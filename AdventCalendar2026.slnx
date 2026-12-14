@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AdventCalendarSolutions.Tests/AdventCalendarSolutions.Tests.csproj" />
+  <Project Path="AdventCalendarSolutions/AdventCalendarSolutions.csproj" />
+</Solution>
